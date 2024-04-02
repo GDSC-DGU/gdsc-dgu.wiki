@@ -17,7 +17,7 @@
 
 ##### 1️⃣ 2기 모집 배너 & 모집 파트
 
-![image](../images/home/home_banner.png)
+<img width="374" alt="recruiting_banner" src="https://github.com/GDSC-DGU/gdsc-dgu/assets/78739194/79a66f01-83f0-4485-a0f2-d3ef90aaae05">
 
 -   2기 모집 배너 : GDSC DGU 이미지를 살린
     -   2기 모집 기간
@@ -29,16 +29,16 @@
 
 ##### 2️⃣ 인재상
 
-![image](../images/home/home_recommand.png)
+<img width="371" alt="recruiting_recommand" src="https://github.com/GDSC-DGU/gdsc-dgu/assets/78739194/e570f576-3db0-473f-93e8-fd8324733e2c">
 
 우리 뭐 이런애 원한다~ 적으면 될듯함
 
 ##### 3️⃣ FAQ
 
-![image](../images/home/home_faq.png)
+<img width="372" alt="recruiting_faq" src="https://github.com/GDSC-DGU/gdsc-dgu/assets/78739194/3811eca7-b3d9-4595-a55d-2418e691b758">
 
 FAQ로 drop down형식으로 디자인 및 구현 하면될듯함.
 
 ### 💻 전체 와이어프레임
 
-![image](../images/home/home.png)
+<img width="476" alt="recruiting_wireframe" src="https://github.com/GDSC-DGU/gdsc-dgu/assets/78739194/5199f398-8bfb-48f3-b349-53a16db637f9">
