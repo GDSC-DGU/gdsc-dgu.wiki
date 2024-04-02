@@ -6,11 +6,11 @@
 </ul>
 <h1>✨ Feature </h1>
 
--   [1️⃣ Home](Plan/home)
+-   [1️⃣ Home](home)
 
--   [2️⃣ Seminar](Plan/seminar)
--   [3️⃣ Project Gallery](Plan/gallery)
+-   [2️⃣ Seminar](seminar)
+-   [3️⃣ Project Gallery](gallery)
 
--   [4️⃣ Member](Plan/member)
--   [5️⃣ Photo&Schedule](Plan/schedule)
--   [6️⃣ Recruiting](Plan/recruiting)
+-   [4️⃣ Member](member)
+-   [5️⃣ Photo&Schedule](schedule)
+-   [6️⃣ Recruiting](recruiting)
