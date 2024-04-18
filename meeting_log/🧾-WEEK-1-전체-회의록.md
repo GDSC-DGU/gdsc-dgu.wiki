@@ -36,3 +36,4 @@ Issue Title : Feature, Design, Fix
 디자인 ---> (전체 디자인 땅땅땅시 개발 고 7일)
 
 개발 ----> (1차 점검 4.18 / 최종 내부 공개 : 5.5 개발감 ->5.6 오픈 세미나 신청 받기 우리 사이트로(페스타 쓰지말고))
+<img width="1624" alt="Screenshot 2024-04-19 at 12 38 18 AM" src="https://github.com/GDSC-DGU/gdsc-dgu/assets/78739194/a6ccc9e1-44d1-440c-9cac-792662a68081">
